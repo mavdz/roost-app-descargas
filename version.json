@@ -1,6 +1,6 @@
 {
-  "versionCode": 2,
-  "version": "1.1.0",
+  "versionCode": 3,
+  "version": "1.2.0",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Primera versión con actualizaciones dentro de la app."
+  "notes": "Más visitas (una cada unos 12 min), raciones extra de comida, todas las aves juntas en la escena, guía de amistad, ventana de la comida, tutorial deslizable y ajustes animados."
 }
