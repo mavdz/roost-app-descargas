@@ -1,6 +1,6 @@
 {
-  "versionCode": 3,
-  "version": "1.2.0",
+  "versionCode": 5,
+  "version": "1.3.0",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Más visitas (una cada unos 12 min), raciones extra de comida, todas las aves juntas en la escena, guía de amistad, ventana de la comida, tutorial deslizable y ajustes animados."
+  "notes": "Copia de seguridad de tu partida (se guarda sola y se recupera tras desinstalar), selectores de ramita sin atascos, interruptor con petirrojo y paquetes al día."
 }
