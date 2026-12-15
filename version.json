@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "version": "1.6.0",
+  "versionCode": 10,
+  "version": "1.7.0",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Interfaz renovada: selectores con una etiqueta que se desliza, tarjetas de comida, menú con dibujos propios y animaciones más cuidadas por toda la app. El farolillo ya sale redondo y con una luz más bonita."
+  "notes": "Cartel nuevo en el jardín, una medalla distinta para cada logro, letra nueva, un máximo de adornos en el comedero, el martín pescador y el arrendajo rehechos, y la lista de aves de temporada en Tu lugar."
 }
