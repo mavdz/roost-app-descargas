@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "version": "1.7.1",
+  "versionCode": 12,
+  "version": "1.7.2",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "El petirrojo de la app sustituye al pollito en el cartel y en Perfil, y «Cómo funciona» pasa a llamarse «Ayuda» en el menú."
+  "notes": "Nuevo petirrojo del icono de la app en el cartel y en Perfil, y el interruptor de silenciar con el pájaro de tres cuartos que duerme y canta."
 }
