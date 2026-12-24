@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "version": "1.8.4",
+  "versionCode": 18,
+  "version": "1.8.5",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Aves de hoy mucho más fluida con muchas aves; el cartel cuenta cada visita; las aves ya no se cambian de sitio cuando llega otra."
+  "notes": "Aves con tamaños más proporcionados y sin taparse entre sí; las aves de poste se posan en un único tronco caído."
 }
