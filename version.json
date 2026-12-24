@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "version": "1.8.3",
+  "versionCode": 17,
+  "version": "1.8.4",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Más fluida: Aves de hoy, el cuaderno, el perfil, la tienda y la lluvia y la nieve cargan y se mueven con menos tirones."
+  "notes": "Aves de hoy mucho más fluida con muchas aves; el cartel cuenta cada visita; las aves ya no se cambian de sitio cuando llega otra."
 }
