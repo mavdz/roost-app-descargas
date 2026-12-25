@@ -1,6 +1,6 @@
 {
-  "versionCode": 21,
-  "version": "1.9.1",
+  "versionCode": 22,
+  "version": "1.9.2",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Ventana de Concentrarse rediseñada y más limpia. Menús y pantallas de carga más fluidos. Las animaciones de aves épicas y legendarias van mucho más suaves. Las aves ya no se amontonan en la rama de arriba: las que no caben bajan al prado, y la charca y el tronco están siempre desde el principio."
+  "notes": "Capas de las aves corregidas (delante de la casita, la cuerda y la charca), «Aves de hoy» más fluido y sobre el mismo jardín, lista de aves de cada comida desplazable, el silencio solo actúa durante la sesión y se restablece al salir o cerrar la app, charca y tronco más cercanos, rama con hasta 5 aves que entran volando y más separada de la barra de estado."
 }
