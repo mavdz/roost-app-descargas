@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "version": "1.8.6",
+  "versionCode": 20,
+  "version": "1.9.0",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "El arranque ya no se congela: la pantalla de inicio se queda hasta que el jardín está listo, y los sonidos se preparan poco a poco para que ni el menú ni Ajustes den tirones al abrirse."
+  "notes": "Interfaz nueva (versión de prueba): el comedero se ve a pantalla completa y un botón central, Concentrarse, abre una ventana con la comida, la duración, el progreso del día y la racha. La duración ahora se elige con un deslizador de 15 minutos a 10 horas."
 }
