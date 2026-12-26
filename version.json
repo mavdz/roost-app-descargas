@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "version": "1.9.2",
+  "versionCode": 23,
+  "version": "1.10.0",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Capas de las aves corregidas (delante de la casita, la cuerda y la charca), «Aves de hoy» más fluido y sobre el mismo jardín, lista de aves de cada comida desplazable, el silencio solo actúa durante la sesión y se restablece al salir o cerrar la app, charca y tronco más cercanos, rama con hasta 5 aves que entran volando y más separada de la barra de estado."
+  "notes": "Roost 1.10.0: más aves a la vez sin que se amontonen (la escena se aleja un poco), máximo de 30 visitas por sesión y las sesiones largas mejoran muy poco las rarezas; semillas: una cada 3 minutos. Toda la interfaz con el estilo limpio de «Concentrarse», cartel de madera nuevo que se balancea al tocarlo, iconos del menú nuevos, chapas de rareza que giran (pulsación larga para filtrar el cuaderno) y filtros múltiples. Petirrojo y urraca redibujados, recuerdos y marcos del perfil nuevos, cuatro adornos nuevos en la tienda, casita con salto al palito, etiqueta sobre el ave en «Aves de hoy», cifras y barra de la sesión más fluidas, cuaderno más ligero, «Tu lugar» reordenado con datos de temporada más fiables, y ajustes sin objetivo diario (el silencio solo deja pasar a tus favoritos y las alarmas)."
 }
