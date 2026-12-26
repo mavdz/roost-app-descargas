@@ -1,6 +1,6 @@
 {
-  "versionCode": 23,
-  "version": "1.10.0",
+  "versionCode": 24,
+  "version": "1.10.1",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Roost 1.10.0: más aves a la vez sin que se amontonen (la escena se aleja un poco), máximo de 30 visitas por sesión y las sesiones largas mejoran muy poco las rarezas; semillas: una cada 3 minutos. Toda la interfaz con el estilo limpio de «Concentrarse», cartel de madera nuevo que se balancea al tocarlo, iconos del menú nuevos, chapas de rareza que giran (pulsación larga para filtrar el cuaderno) y filtros múltiples. Petirrojo y urraca redibujados, recuerdos y marcos del perfil nuevos, cuatro adornos nuevos en la tienda, casita con salto al palito, etiqueta sobre el ave en «Aves de hoy», cifras y barra de la sesión más fluidas, cuaderno más ligero, «Tu lugar» reordenado con datos de temporada más fiables, y ajustes sin objetivo diario (el silencio solo deja pasar a tus favoritos y las alarmas)."
+  "notes": "Roost 1.10.1: arreglo de las visitas que no se veían al acabar una sesión larga (ahora salen todas), cielo de las aves épicas y legendarias mucho más ligero, cartel de nombre más pequeño en «Aves de hoy» que se quita al tocar, resumen de la visita mejor encuadrado, cartel de madera de Roost con los listones juntos y «Ver aves de hoy» moviéndose como un solo bloque, fondos del perfil nuevos y la chapa de rareza gira sin moverse de sitio."
 }
