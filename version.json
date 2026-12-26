@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "version": "1.10.1",
+  "versionCode": 25,
+  "version": "1.10.2",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Roost 1.10.1: arreglo de las visitas que no se veían al acabar una sesión larga (ahora salen todas), cielo de las aves épicas y legendarias mucho más ligero, cartel de nombre más pequeño en «Aves de hoy» que se quita al tocar, resumen de la visita mejor encuadrado, cartel de madera de Roost con los listones juntos y «Ver aves de hoy» moviéndose como un solo bloque, fondos del perfil nuevos y la chapa de rareza gira sin moverse de sitio."
+  "notes": "Carteles con física propia (el de abajo cuelga del de arriba y se mecen distinto). El pájaro de la casita mide lo mismo dentro y fuera. Urraca rediseñada, más parecida al rabilargo. Las aves de Aves de hoy se tocan solo por su cuerpo, así las pequeñas de atrás ya no se tapan. Botón de concentrarse con nido nuevo y petirrojo que se duerme al tocarlo."
 }
