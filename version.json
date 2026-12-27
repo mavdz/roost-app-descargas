@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "version": "1.10.3",
+  "versionCode": 27,
+  "version": "1.10.4",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Cabeceras de madera en los menús, filtros del cuaderno en una fila con flechitas, polaroids con toque suave, perfil por pestañas con carnet nuevo, diario por día, semana, mes y año con gráficas y calendario, deslizadores con semilla nueva, chapa de rareza arreglada y Aves de hoy más ligera."
+  "notes": "Etiquetas como en Forest: diez ya hechas (Trabajo, Estudio, Descanso…) que puedes renombrar, recolorear o archivar, y crear las tuyas con el selector de color. Nuevo ajuste de animaciones (Normales o Reducidas) para móviles justos, con aviso si tu móvil tiene «Quitar animaciones». Comida del comedero con dibujo nuevo."
 }
