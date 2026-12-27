@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "version": "1.10.4",
+  "versionCode": 28,
+  "version": "1.10.5",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Etiquetas: diez ya hechas (Trabajo, Estudio, Descanso…) que puedes renombrar, recolorear o archivar, y crear las tuyas con el selector de color. Nuevo ajuste de animaciones (Normales o Reducidas) para móviles justos, con aviso si tu móvil tiene «Quitar animaciones». Comida del comedero con dibujo nuevo."
+  "notes": "14 aves nuevas (ya son 100): vencejo, alondra, estornino pinto, papamoscas gris, zorzal charlo, roquero solitario, pájaro moscón, chova piquirroja, carraca, torcecuello, gavilán, espátula, cigüeña negra y alimoche. La comida nueva se ve llenarse al cerrar la ventana o al empezar. Lluvia y nieve más irregulares y naturales, sin gastar más."
 }
