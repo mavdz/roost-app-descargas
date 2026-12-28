@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "version": "1.10.7",
+  "versionCode": 31,
+  "version": "1.10.8",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Carteles pintados a pincel. El comedero, la casita y el columpio ya se mueven siempre con Animaciones en Normales, aunque el móvil tenga quitadas las animaciones. Botón Empezar más visible, lápiz para editar la etiqueta, bandada del atardecer más natural. Diario con leyenda más clara, rueda arreglada y selector animado. Puedes echar toda la comida que quieras (lo que sobra mejora un poco las opciones de las aves raras). Ahora pueden venir todas las aves en cualquier lugar, con más opciones las de la zona. Filtros del cuaderno en tres líneas y por encima. Iconos de rareza con aves. Aviso claro cuando hay versión nueva."
+  "notes": "Las visitas épicas y legendarias van más fluidas: el suspense espera a que las aves anteriores se posen y ya no se repinta todo el jardín. El ave que entra en la casita ahora se le ve llegar y posarse antes de meterse. El resumen de visitas ya no se ve aplastado."
 }
