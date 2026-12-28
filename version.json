@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "version": "1.10.6",
+  "versionCode": 30,
+  "version": "1.10.7",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Carteles más grandes y rotulados a mano. Todas las aves con dos nombres. Ajustes: la descripción de Animaciones cambia con la opción y el encabezado de avisos ahora es «Notificaciones y llamadas». El botón solo dice Concentrarse."
+  "notes": "Carteles pintados a pincel. El comedero, la casita y el columpio ya se mueven siempre con Animaciones en Normales, aunque el móvil tenga quitadas las animaciones. Botón Empezar más visible, lápiz para editar la etiqueta, bandada del atardecer más natural. Diario con leyenda más clara, rueda arreglada y selector animado. Puedes echar toda la comida que quieras (lo que sobra mejora un poco las opciones de las aves raras). Ahora pueden venir todas las aves en cualquier lugar, con más opciones las de la zona. Filtros del cuaderno en tres líneas y por encima. Iconos de rareza con aves. Aviso claro cuando hay versión nueva."
 }
