@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "version": "1.10.8",
+  "versionCode": 32,
+  "version": "1.11.0",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Las visitas épicas y legendarias van más fluidas: el suspense espera a que las aves anteriores se posen y ya no se repinta todo el jardín. El ave que entra en la casita ahora se le ve llegar y posarse antes de meterse. El resumen de visitas ya no se ve aplastado."
+  "notes": "Logros rediseñados en estilo plano. Nuevo ajuste «Margen al salir de la app» (5 s a 2 min, por defecto 30 s) con un total por sesión. Cronómetro libre y descansos (25+5, 50+10 u otro). Aves de hoy: sin solapes, salida por los bordes y menos tirones. Las aves grandes ya no se posan en la casita ni en el bebedero y todas se ven con su tamaño real."
 }
