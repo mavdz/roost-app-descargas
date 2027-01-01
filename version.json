@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "version": "1.12.0",
+  "versionCode": 34,
+  "version": "1.13.0",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Quince aves nuevas de fuera de España que solo llegan al mantener una racha de días (de 7 a 500). Día de perdón en la tienda para no perder la racha, y desafíos del día, la semana y el mes en el diario. Metas semanales y avisos. Inicio rápido adaptado al menú. Un recuerdo con dibujo propio para cada ave y logros con la silueta de cada ave en color. Botones Poner y Guardar en la tienda. Los filtros del cuaderno vuelven a deslizarse."
+  "notes": "Las aves tienen ahora un tamaño proporcional al real en todo el jardín: las grandes comen en el suelo, el prado tiene tres filas y la charca y el tronco tienen perspectiva. Charca rediseñada. Las visitas de cada sesión tienen un tope y las semillas cuestan más esfuerzo. El día de perdón pasa a ser el escudo de racha, con aviso cuando salva la racha. Aviso al acabar el tiempo antes de ver las aves y avisos al empezar y terminar los descansos. Vista previa de adornos en tu comedero antes de comprar. Perfil editable tocando la foto, el fondo o el título, y explicación del rango. Etiquetas con vista previa al editar. Tutorial renovado. Carteles de Aves de hoy más separados y que siguen al ave. Barra de probabilidades siempre visible y selectores que llegan hasta el final. Menos lag en la tienda y en los reveles de aves épicas y legendarias."
 }
