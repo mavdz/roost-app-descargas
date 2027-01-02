@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "version": "1.13.0",
+  "versionCode": 35,
+  "version": "1.13.1",
   "apk": "https://raw.githubusercontent.com/mavdz/roost-app-descargas/main/Roost.apk",
-  "notes": "Las aves tienen ahora un tamaño proporcional al real en todo el jardín: las grandes comen en el suelo, el prado tiene tres filas y la charca y el tronco tienen perspectiva. Charca rediseñada. Las visitas de cada sesión tienen un tope y las semillas cuestan más esfuerzo. El día de perdón pasa a ser el escudo de racha, con aviso cuando salva la racha. Aviso al acabar el tiempo antes de ver las aves y avisos al empezar y terminar los descansos. Vista previa de adornos en tu comedero antes de comprar. Perfil editable tocando la foto, el fondo o el título, y explicación del rango. Etiquetas con vista previa al editar. Tutorial renovado. Carteles de Aves de hoy más separados y que siguen al ave. Barra de probabilidades siempre visible y selectores que llegan hasta el final. Menos lag en la tienda y en los reveles de aves épicas y legendarias."
+  "notes": "El comedero, el columpio y la casita ya no dejan de balancearse al usar la app. Los selectores llegan hasta el final de la barra. La charca y el tronco se ven más grandes desde el principio. Ahora pueden venir hasta 15 visitas por sesión. Escudos de racha con animación al comprarlos y un recuadro más lleno. El botón para ver un adorno en tu comedero es más pequeño y con el mismo estilo que los demás. Tutorial más corto, de 6 láminas. Barra de probabilidades de rareza más compacta en el menú de sesión."
 }
